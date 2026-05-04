@@ -63,3 +63,4 @@ D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NE
 D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDependencies\obj\Debug\net8.0\DotNetDependencies.pdb
 D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDependencies\obj\Debug\net8.0\DotNetDependencies.genruntimeconfig.cache
 D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDependencies\obj\Debug\net8.0\ref\DotNetDependencies.dll
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDependencies\obj\Debug\net8.0\DotNetDependencies.sourcelink.json

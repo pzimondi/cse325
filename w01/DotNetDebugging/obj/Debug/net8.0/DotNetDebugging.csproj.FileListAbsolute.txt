@@ -1,0 +1,15 @@
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\bin\Debug\net8.0\DotNetDebugging.exe
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\bin\Debug\net8.0\DotNetDebugging.deps.json
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\bin\Debug\net8.0\DotNetDebugging.runtimeconfig.json
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\bin\Debug\net8.0\DotNetDebugging.dll
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\bin\Debug\net8.0\DotNetDebugging.pdb
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.GeneratedMSBuildEditorConfig.editorconfig
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.AssemblyInfoInputs.cache
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.AssemblyInfo.cs
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.csproj.CoreCompileInputs.cache
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.sourcelink.json
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.dll
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\refint\DotNetDebugging.dll
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.pdb
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\DotNetDebugging.genruntimeconfig.cache
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\DotNetDebugging\obj\Debug\net8.0\ref\DotNetDebugging.dll
