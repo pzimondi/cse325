@@ -1,0 +1,10 @@
+Sales Summary
+----------------------------
+ Total Sales: $91,727.26
+
+ Details:
+  sales.json: $22,385.32
+  201/sales.json: $29,696.62
+  202/sales.json: $12,345.78
+  203/sales.json: $8,534.11
+  204/sales.json: $18,765.43

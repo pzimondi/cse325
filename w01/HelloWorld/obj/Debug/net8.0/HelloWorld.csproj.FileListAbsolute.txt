@@ -1,0 +1,14 @@
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\bin\Debug\net8.0\HelloWorld.exe
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\bin\Debug\net8.0\HelloWorld.deps.json
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\bin\Debug\net8.0\HelloWorld.runtimeconfig.json
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\bin\Debug\net8.0\HelloWorld.dll
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\bin\Debug\net8.0\HelloWorld.pdb
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfoInputs.cache
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfo.cs
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\HelloWorld.dll
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\refint\HelloWorld.dll
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\HelloWorld.pdb
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\HelloWorld.genruntimeconfig.cache
+D:\XUL\CES\PIDDO\BYUI\SOFTWARE DEVELOPMENT\Software Development\CSE325.002 - .NET Software Development\REPO\cse325\w01\HelloWorld\obj\Debug\net8.0\ref\HelloWorld.dll
