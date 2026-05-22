@@ -8,7 +8,6 @@ builder.Services.AddServerSideBlazor();
 builder.Services.AddControllers();
 
 // Register the pizzas service
-builder.Services.AddSingleton<BlazingPizza.Data.PizzaService>();
 
 builder.Services.AddHttpClient();
 builder.Services.AddSqlite<PizzaStoreContext>("Data Source=pizza.db");

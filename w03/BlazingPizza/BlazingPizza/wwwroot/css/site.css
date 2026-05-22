@@ -756,3 +756,14 @@ input[type=range] {
         transform: translateX(500px);
     }
 }
+
+
+html,
+body {
+    overflow-y: auto;
+    height: auto;
+}
+
+.main {
+    overflow-y: auto;
+}
